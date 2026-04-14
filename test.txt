@@ -1,1 +1,4 @@
 hello git
+git is free software distributed
+git is very beautiful
+
